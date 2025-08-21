@@ -18,4 +18,4 @@ This package will recognize `*.conf`, `*.conf.erb`, `nginx.conf`, `mime.types`, 
 Screenshots
 -----------
 
-![screenshot](https://github.com/brandonwamboldt/sublime-nginx/blob/master/screenshot.png?raw=true "Screenshot using SpaceGray theme")
+![screenshot](screenshot.png "Screenshot using SpaceGray theme")
